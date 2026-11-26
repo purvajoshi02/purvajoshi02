@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:c4a1e1,100:7c5cbf&height=200&section=header&text=Purva%20Joshi&fontColor=ffffff&fontSize=52&fontAlignY=40&animation=fadeIn&desc=Code%20%C2%B7%20Data%20%C2%B7%20Curiosity&descAlignY=62&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:c4a1e1,100:7c5cbf&height=200&section=header&text=Purva%20Joshi&fontColor=ffffff&fontSize=52&fontAlignY=40&animation=fadeIn&desc=Data%20Analyst%20%C2%B7%20Insights%20%C2%B7%20Storytelling&descAlignY=62&descSize=18" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=C4A1E1&center=true&vCenter=true&width=560&lines=%3E+turning+ideas+into+working+code;%3E+python+%7C+c%2B%2B+%7C+typescript+%7C+php;%3E+ml%2C+deep+learning+%26+security+explorer;%3E+open+to+collaborate" alt="typing" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=C4A1E1&center=true&vCenter=true&width=560&lines=%3E+turning+raw+data+into+decisions;%3E+python+%7C+sql+%7C+pandas+%7C+power+bi;%3E+eda%2C+dashboards+%26+ml+insights;%3E+open+to+data+analyst+roles" alt="typing" />
 
 <br/><br/>
 
@@ -16,26 +16,26 @@
 
 ```bash
 purva@github:~$ whoami
-> Purva Joshi — developer & tech explorer
+> Purva Joshi — Data Analyst, turning messy data into clear insights
 
 purva@github:~$ cat interests.txt
-> machine learning  |  deep learning  |  web apps  |  cybersecurity  |  finance + AI
+> data analysis  |  EDA & visualization  |  SQL  |  machine learning  |  finance analytics
 
 purva@github:~$ cat status.txt
-> building projects, learning daily, shipping often
+> building analytics projects, learning daily, open to opportunities
 ```
 
 <br/>
 
-## ✦ Toolbox
+## ✦ Analyst Toolbox
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,ts,php,html,css,git,github,vscode,jupyter&theme=light" />
+  <img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn,mysql,powerbi,jupyter,cpp,git,github,vscode&theme=light" />
 </div>
 
 <br/>
 
-## ✦ Featured Work
+## ✦ Featured Projects
 
 <div align="center">
 
